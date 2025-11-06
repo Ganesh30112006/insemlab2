@@ -1,0 +1,7 @@
+backend:
+  image: ganesh301106/travel-backend:v1
+  port: 8080
+
+frontend:
+  image: ganesh301106/travel-frontend:v1
+  port: 80
